@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML to Figma Theme</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo">Project Name</div>
+    <nav class="nav">
+      <a class="nav-item">Home</a>
+      <a class="nav-item">Works</a>
+      <a class="nav-item">About</a>
+      <a class="nav-item">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1 class="hero-title">Creative Portfolio</h1>
+    <p class="hero-text">Imported via html.design.figma</p>
+  </section>
+
+  <section class="section works">
+    <h2 class="section-title">Works</h2>
+    <div class="grid">
+      <div class="card">Project 01</div>
+      <div class="card">Project 02</div>
+      <div class="card">Project 03</div>
+      <div class="card">Project 04</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-text">© 2026</p>
+  </footer>
+
+</body>
+</html>
